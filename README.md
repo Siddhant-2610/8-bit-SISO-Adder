@@ -2,7 +2,7 @@
 **SCL 180nm CMOS | Transistor-Level Full Custom Physical Design**
 
 ## Overview
-This repository contains the full-custom, transistor-level physical implementation and post-silicon characterization of a 8-Bit SISO Adder in the SCL 180nm CMOS process. 
+This repository contains the full-custom, transistor-level physical implementation and post-layout characterization of a 8-Bit SISO Adder in the SCL 180nm CMOS process. 
 
 To maintain control over device geometry, active-area sharing, and parasitic routing penalties, automated standard-cell synthesis methodologies were intentionally bypassed. The project focuses on the complete Backend-of-Line (BEOL) workflow: schematic capture of fundamental logic primitives, custom standard cell layout utilizing Euler path optimization, top-level datapath integration, and Assura sign-off (DRC, LVS, PEX).
 
